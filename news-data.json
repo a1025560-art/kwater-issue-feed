@@ -1,21 +1,123 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T19:10+09:00",
+  "generated_at": "2026-12-16T15:01+09:00",
   "source": "Google News RSS · 검색 결과 (자동 사실 검증 아님)",
   "source_url": "https://news.google.com/rss/search?q=%28%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%22%20OR%20%22K-water%22%20OR%20%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%20%EC%A3%BC%EC%95%94%EB%8C%90%22%29%20when%3A30d&hl=ko&gl=KR&ceid=KR:ko",
   "items": [
     {
-      "id": "5b6823dfe7d8154e27",
-      "title": "K-water연구원, 3년 연속 안전관리 '우수연구실' 인증 - 뉴스핌",
-      "date": "2026-12-15",
-      "source": "뉴스핌",
+      "id": "19d37e9dc0203bc63d",
+      "title": "K-water, 창립 60주년 내부통제 공동선언…\"성과만큼 정당한 과정 중시\" - 파이낸셜뉴스",
+      "date": "2026-12-16",
+      "source": "파이낸셜뉴스",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tanlrMEdFcTFVa3c5TkNMa0ZwbVl0VXMzcDVuMVRxM1llVmtzWDhKNWpKcWpJM2E5TnVJdmp6TGtDMm9aM013WmNLVmhXcTJlNmJaX3VDVzVqamVs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHVnlERU1Ma3VIOUZVNEE4NHE0bDJETHJoRWs4LV9mNVptZG5CZFdjYXVLcU1jY3l2OC1LVkxITTl5SmRHVlNBTWUzZDhaeW8zUDBkTFM3Ml9MZw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "ec80c2952d887b3980",
+      "title": "한국수자원공사, 예방 중심 내부통제 강화…창립 60주년 책임·ESG 경영 기반 확립 - 에너지데일리",
+      "date": "2026-12-16",
+      "source": "에너지데일리",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pQzFuSEdUaGh6OF93MnNTTUlacjk1VjdNWGlWUF9XV2ZDNk85Vl92QjdTUmxJN1pfekEzM09TaGU1SlJyN1BuVmlETktxSzFtdkZWZW5iQmJsRUctdVVVcnVNQ2xnOVBRQjZTVzFOUzNydw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "사업관리"
+      ],
+      "folder": "company-overview"
+    },
+    {
+      "id": "e117938941cc3bc54a",
+      "title": "[한국수자원공사] 스타트업과 AI 기후테크 협력으로 2년 연속 최우수 수요기업 선정 - 워터저널",
+      "date": "2026-12-16",
+      "source": "워터저널",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lb08ySXotVWpnYXNMb0lLN1A0clZ5ZUpQNG92b3JGa2pZQi11V1diSC1HVkVlcVRaMC1CUWhBbHlPbHBxRlgtR2Z5dzN6NW5Zc3h0am9VWU43WTF6SU54VU9hc2xqMTJtelpwb0U3QThvUdIBdkFVX3lxTFBEd21ySG9xeWhmZ0FpN1Z1V1B4WkJpUXk1NlhGSDBKV1NETlJzYmFDOFZwdWVGczhNV192UHRxSjFCc296d3JlMlFPS3paSlZkVjB0NERvRVhGOHh0VEFUUml2Y2E3Ql9qUnZjQ184R2xnblVoQVE?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "역동",
+        "공정"
+      ],
+      "folder": "project-p5"
+    },
+    {
+      "id": "aeddc46156677147f7",
+      "title": "한국수자원공사, 창립 60주년 앞두고 ‘안전·청렴’ 책임경영 강화 - 리드경제",
+      "date": "2026-12-16",
+      "source": "리드경제",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93V29lNWk5YXRaZDAyTkFpbG9hbDh1Y2pUZk0tN29hNDRIRFYxMjNnMkpiZDQxTHQwTjlPUDF3bDc5S0FTdTUzczVrVk1qX1Atc0JnSEdhYzVRLWt4ekEzclp3YTZmSmJ3WjVtQm15ZXA?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "안전",
+        "공정",
+        "사업관리"
+      ],
+      "folder": "project-p4"
+    },
+    {
+      "id": "e50dfd0252e0272ab3",
+      "title": "한국수자원공사 영주댐지사, 이불 1천190채 빨아주고 겨울 이불 70채 나눠 - 매일신문",
+      "date": "2026-12-16",
+      "source": "매일신문",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ERDNqVlhxbWc3RGhtaEs0c0d1WHp5cWlWalBnRHNXejRWWkxENEtrSnp4WWFnTl92Z183NUk5dW0tWmJORnFzdjBEOXByUGtFT3plTDVDb2ZhSHRnWWZvdFZ3?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "9df84f3b7c2ae76c7b",
+      "title": "한국수자원공사, 내부통제 확립 선언…\"안전·청렴 원칙 정착\" - 뉴스락",
+      "date": "2026-12-16",
+      "source": "뉴스락",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ydENfc2FhLUR0cWZOSXZLdm9SVEkwSzlZLWpORmlsalllX3BTZERwSzRyc2otLVFNVVlLVDFweDBBbGZocWVybGlxcDgxcjQ5c25oUmM2SG9JMXFfXzJzUVA3d3V2YkZDdkRFcg?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "안전",
+        "공정"
+      ],
+      "folder": "project-p4"
+    },
+    {
+      "id": "b81e860a5a0457cae4",
+      "title": "K-water, 창립 60주년 앞두고 책임경영 강화 - 충남일보",
+      "date": "2026-12-16",
+      "source": "충남일보",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXZXZUNzNPRkh5aXhIZmhxcGZjT3ctZEF1VjV4VUFEdFZMa1ZWZkZkVTNoaFJSR0xZbFRzMkI3ekp3RXgwOVhHMk5sYTdrcDdyTER0THhBbE56aThaV3hyN2t4X3JoT0lTR3JWcS0wbThnTXM?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "사업관리"
+      ],
+      "folder": "company-overview"
+    },
+    {
+      "id": "18171e4894c1b7b77b",
+      "title": "한국수자원공사 K-water연구원, 안전관리 우수연구실 2개소 신규 인증 획득 - 대한뉴스방송",
+      "date": "2026-12-16",
+      "source": "대한뉴스방송",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdS1UZ0NHV1dXMUtrV3BiM0w0WFMxZnpWU1FWc0M4ZFdqUHRxRndsQnhoRE14QWV4bFQ5UzNyNnYzR2cySDhLTjU1UU5DTzN1dkpILU1SRjFqWE53OUlHa2lOSVBfZWJCNnNEaXd3?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [
         "안전"
       ],
       "folder": "project-p4"
+    },
+    {
+      "id": "603b6c367e03656194",
+      "title": "한국수자원공사, 오픈이노베이션 2년 연속 우수기업…장관 표창 - 국제뉴스",
+      "date": "2026-12-15",
+      "source": "국제뉴스",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6dHFIQjJ6WFR3WEw0TEhadWFLM2RXX2ktUDRTWkkzN3hFbXRubXlpZGI4SkdPdGtGZWJqMVpGbnBkTmg1c3JrU1dKd3R4LXdHUHd6dU41YU5uUU5HeDBIOC1xQlJnVkhjeVpRZVB3?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
     },
     {
       "id": "1ada8c92ef76cbe22e",
@@ -57,6 +159,19 @@
       "folder": "project-p5"
     },
     {
+      "id": "5b6823dfe7d8154e27",
+      "title": "K-water연구원, 3년 연속 안전관리 '우수연구실' 인증 - 뉴스핌",
+      "date": "2026-12-15",
+      "source": "뉴스핌",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tanlrMEdFcTFVa3c5TkNMa0ZwbVl0VXMzcDVuMVRxM1llVmtzWDhKNWpKcWpJM2E5TnVJdmp6TGtDMm9aM013WmNLVmhXcTJlNmJaX3VDVzVqamVs?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "안전"
+      ],
+      "folder": "project-p4"
+    },
+    {
       "id": "d369631eae08556b20",
       "title": "K-water, 2년 연속 우수 수요기업 선정 - 금강일보",
       "date": "2026-12-15",
@@ -66,6 +181,19 @@
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
+    },
+    {
+      "id": "9c2fc73c01e9a893af",
+      "title": "가천대 스타트업칼리지·한국수자원공사, ‘2026 AI for Climate Tech’ 최종성과보고회 개최 - Usline(유스라인)",
+      "date": "2026-12-15",
+      "source": "Usline(유스라인)",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90YnBZSFJnYlJXREQxNHNqa1NwRnA2VU15NkQxT0lEVVVMeG05X01MYXdXQzdoTDdScFBpREI1cG1BTHE3RU9QWnhUWWZkdVBqUll5ZmZFTVRCWGJXUkZvMzY0V0VNZ9IBaEFVX3lxTE1WSTJISmtpT2ExRGFUNzlSQlp3c004MFZwT3k1ZFF3TW50ZTYxcmstT3QtVmZCNVBfeG9XSWVyUzlVZzNueWRfUWY2QTNhZk15Rk81eEd3ZkhPUkhUMzNST1VKT1l2R0dK?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "역동"
+      ],
+      "folder": "project-p5"
     },
     {
       "id": "424ae612736d9fa404",
@@ -81,12 +209,12 @@
       "folder": "project-p4"
     },
     {
-      "id": "b9c3dd3cc40f641124",
-      "title": "K-water, AI 기후테크 협력으로 중기부 장관 표창 - 뉴스티앤티",
+      "id": "c6b646d12d93735a18",
+      "title": "K-water, 스타트업과 AI 기후테크 협력으로 2년 연속 최우수 수요기업 선정 - 한국건설신문",
       "date": "2026-12-15",
-      "source": "뉴스티앤티",
+      "source": "한국건설신문",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96ZzFGYjA2OFdjc2ZYbWcyS1hUdVhCRlBnYTJRLVFGRW9IYWxNSVlaUDliQU5vUmtrZTlsVlFUZERveGdHbWdITWpPUFpyQmhVRE9pX0dtanp5cjlrX0t2Vmw5bmIta3VfY3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LMjZjQ2w1LTlUR2RlTFJ3QkpwTU5peHJaeGFKU3BiM3RvMmpLeF9TR1oxVEswa1RfQUdVUWNodXNKaEVNX3o5RkN2T0QyQkp6UGFqQUFFdWlsVTBJdXI3TUM2S1JaMW9pblFF?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [
         "역동",
@@ -109,6 +237,33 @@
       "folder": "project-p5"
     },
     {
+      "id": "b9c3dd3cc40f641124",
+      "title": "K-water, AI 기후테크 협력으로 중기부 장관 표창 - 뉴스티앤티",
+      "date": "2026-12-15",
+      "source": "뉴스티앤티",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96ZzFGYjA2OFdjc2ZYbWcyS1hUdVhCRlBnYTJRLVFGRW9IYWxNSVlaUDliQU5vUmtrZTlsVlFUZERveGdHbWdITWpPUFpyQmhVRE9pX0dtanp5cjlrX0t2Vmw5bmIta3VfY3c?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "역동",
+        "공정"
+      ],
+      "folder": "project-p5"
+    },
+    {
+      "id": "aeced3327d267a367d",
+      "title": "K-water연구원 3년간 연구실 4곳 국가 공인 안전인증 - 충청일보",
+      "date": "2026-12-15",
+      "source": "충청일보",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYMGZVcWZEWC1LZ3R3aG1hbVVzUGRTU2tvSkpZb3NBMmoxdWZQZW01aWxlRjVDdnVHdndIQ1NSaWVqYXJCdXB4dGh3S3VRNE5FbXdVNXk4TjdqTWFoMWw2ajh2WXd3S3VmTnk5T1hkN0o?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "안전"
+      ],
+      "folder": "project-p4"
+    },
+    {
       "id": "565606bb38eaf96b5c",
       "title": "한국수자원공사, AI 기후테크 성과… 중기부 장관 표창 - S저널",
       "date": "2026-12-15",
@@ -128,6 +283,19 @@
       "source": "라이센스뉴스",
       "sourceType": "external",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EeVdCbERDSmY3eUhQZDdIdEFyN3RFdXF2ZUNNQ1NFbzNsSHQ5Y1g3VHlXQkY4UWdsMkt0UHNJUnRjcmNtWG5tQWpZMzBVOTl6WjZfR284Q2hMX18zYUN1MUtZQmFGTk15Wlln?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "역동"
+      ],
+      "folder": "project-p5"
+    },
+    {
+      "id": "427d4f44c885e344c9",
+      "title": "한국수자원공사, 2년 연속 우수 수요기업… AI 기후테크 상생 확대 - 중부매일",
+      "date": "2026-12-15",
+      "source": "중부매일",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9POGh6a0FNVFpuQ0pfZEJsZm1pQkhfWFdLU1pQdmhjRXpEVVJQT3FfYVNzS0Y4VEk3Z1ZpR3BSWVNCRGd0R0t2ZnFxYl9ubW5pYkRsQm9hWjF0VUY3M1djckNPU2s4dEhVS3fSAW5BVV95cUxPMjRKSGowV2hGV0JxYUJMeTUxMGVrZDJPVXRHd3RFQ3NUWGlaNWx6em84N19nMGxVYXZZb2FNMmNuTlpuMnRaRnBJN1ZDZERscGU5VGxURm14RnZWZS1GUG1kOTNlYTdPSk9qblNXdw?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [
         "역동"
@@ -219,19 +387,6 @@
       "folder": "project-p4"
     },
     {
-      "id": "b2b8b29ffb90ed6a5d",
-      "title": "‘중대재해 0건’ 한국수자원공사, 내년에도 안전 고삐 조인다 - 투데이신문",
-      "date": "2026-12-11",
-      "source": "투데이신문",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wUlVTYW0xMkZ6R0lCWjJDbGplMEIxTXB4dk5lSzNWNmFOZ01MZ2NGQ3ZLQXl0M2dneW52dGk5c2lVaFRtZDAtakZ2SERpRmVWY29OUl9JRTlFSnA3bzVPb1FWbi0xX1UwM0NWUlNrSdIBb0FVX3lxTE9wUlVTYW0xMkZ6R0lCWjJDbGplMEIxTXB4dk5lSzNWNmFOZ01MZ2NGQ3ZLQXl0M2dneW52dGk5c2lVaFRtZDAtakZ2SERpRmVWY29OUl9JRTlFSnA3bzVPb1FWbi0xX1UwM0NWUlNrSQ?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "안전"
-      ],
-      "folder": "project-p4"
-    },
-    {
       "id": "4d3f919ce454695219",
       "title": "[한국수자원공사] AI·디지털트윈 물관리, 일본 방재 현장에 적용 무대 넓힌다 - 워터저널",
       "date": "2026-12-11",
@@ -243,6 +398,19 @@
         "역동"
       ],
       "folder": "project-p5"
+    },
+    {
+      "id": "b2b8b29ffb90ed6a5d",
+      "title": "‘중대재해 0건’ 한국수자원공사, 내년에도 안전 고삐 조인다 - 투데이신문",
+      "date": "2026-12-11",
+      "source": "투데이신문",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzeW5kdFVJbnBLNjlpU1hhS04zbm9RUFU0alZnU1h2RERiejBnaksxRFZEWlNmbml4WHdUaENsSHprU0JPQlV4RDJObTA0RldXS0lRUXpXSVFoVThidzR3QmZGVUFNRTFFaWFN0gFvQVVfeXFMT3BSVVNhbTEyRnpHSUJaMkNsamUwQjFNcHh2TmVLM1Y2YU5nTUxnY0ZDdktBeXQzZ2d5bnZ0aTlzaVVoVG1kMC1qRnZIRGlGZVZjb05SX0lFOUVKcDdvNU9vUVZuLTFfVTAzQ1ZSU2tJ?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "안전"
+      ],
+      "folder": "project-p4"
     },
     {
       "id": "269417884548347967",
@@ -315,17 +483,6 @@
       "folder": "company-overview"
     },
     {
-      "id": "3a57cdaa0768f7f204",
-      "title": "한국수자원공사, 새는 물 잡아 탄소도 줄인다…연간 17만 톤 감축 기대 - 리드경제",
-      "date": "2026-12-09",
-      "source": "리드경제",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45cUpVX1o0elpIX3RzNkpNc3p3TmdSYnQxVlZlWUVxRkhvczl2UjNBZ2JBSXBEVV84Ny01X1ZmSlVvR0tiTF9oMnR3SU51S2k5RjlkaVI4MGFIVEJDejh2eHJoMFVMcGY0STJMMzFsZmY?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
       "id": "9d7e582c42916c1d60",
       "title": "한국수자원공사, 일본과 AI·디지털트윈 물관리 협력 - S저널",
       "date": "2026-12-09",
@@ -340,153 +497,12 @@
       "folder": "project-p5"
     },
     {
-      "id": "ca3251069b0df49184",
-      "title": "한국수자원공사, 누수 줄인 효과 온실가스 감축량으로 산정한다 - 업코리아",
-      "date": "2026-12-09",
-      "source": "업코리아",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlTE9qT0ZJbGNpdW1FdWpCdE11UWl6c04tOFFpSTJIZXlhZHhNR1g4cFhvcENRSlNOUm5FYS1Wc2ZTVVhPYk1IR1pxU2NwM1h6T1I3UzVWMi1MY2w3TlQ4WlkzSmxuejVYUFNERkZR?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "안전"
-      ],
-      "folder": "project-p4"
-    },
-    {
       "id": "31e5a136e5b41e73dd",
       "title": "이승환 한강청장, 한국수자원공사 덕소정수장 '순환자원 인정' 점검 - 팔당유역신문",
       "date": "2026-12-09",
       "source": "팔당유역신문",
       "sourceType": "external",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zMlB4NnlucnphSU1SNXdPVTBlaW5KODFYVWNMOGdfQzlhRGhTZlh2ZTJlcUJIdVhscFdtTTRPemhjdkExa2VrZ3B6cWd2aWZlLUJaRWZrLTFwbTNnUEh1cFY0ZmdJTThtRlhB?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "03549d28e569051828",
-      "title": "`가정 내 수도배관 청소해드려요`…K-water 군위댐지사, `토털 물복지` 눈길 - 매일신문",
-      "date": "2026-12-08",
-      "source": "매일신문",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81d0FOelg4aThPZlUtYlBMd3BXMlhnTXdrRFZJbDlZYmZuTHJFc1k2eUJUbnFwY3JJc2trV0RSS1NkWXJ0dDIyS01pX2ZZNmVOMjBnbHlDcjhhMHdpS09EM0xB?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "178fe94e3807142fb1",
-      "title": "[한국수자원공사] 양승조 사장, 신입사원과 연탄 나눔…“양극화 해소·따뜻한 물복지 실천” - 워터저널",
-      "date": "2026-12-07",
-      "source": "워터저널",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wQl9ld25LSGdhWjJ0ZUtxLUJKbmhFSlVEMHpuZUh4MHpZVVlRM0FtRnYyZFN5cDBSdjA2UVFCQnFRSmMtemZaWE1ISW5hMzhvZmswUzBvbVpobEJES1BJUUhucU15TEdCN1VZWnZDMVZoQdIBdkFVX3lxTE50WjkxTnFoWE02cWQyTkVNcEVsbVJHQnhRQkVKOHdWUGpFM1REaWRrM3pRdnpWRVZBaThmM0Z0cUZ4TGtrbzhLQTFHeG9OdE9tLVV1T01uX2xjcGFPcFBDeHFaeUFPazY1S0xuT3RnWDNxY0hWSnc?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "b8093e072a5fd97366",
-      "title": "K-water 안동권지사·안동시, 녹전면 `친환경 부숙제 시범단지` 본격 추진 - 매일신문",
-      "date": "2026-12-07",
-      "source": "매일신문",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IQk55T0dsREN0SkM0bG5HMmRYVDRELWRXb2c4bmRrXzFvMUVVX3J4cU5JRTVZRk1mR1NDYVMybDdJaU1wQktoVW1EMlk4QklHODlsYy1YTTc2Z3hSV3lvYTF3?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "c935feb0087fd266ba",
-      "title": "K-water 양승조 사장과 신입사원, 연탄 배달 나서 - 금강일보",
-      "date": "2026-12-06",
-      "source": "금강일보",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50TE1FTExwcnlxaGtGdjJ3YzNSbjI0ZkVnVk9obWVYbGxaVDhBdHdWN29oOF8wYnBCRFNwRVJyZFNxaGVBX2E0RjFuR0hqZXRJRXVmZmJ5dklfUlRTTkxYdk85NWlPU1NabFE?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "bc04d978bea41b2e7a",
-      "title": "“센스톤의 조력자 될 것”... K-water의 OT 보안 상생 - 보안뉴스",
-      "date": "2026-12-03",
-      "source": "보안뉴스",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SV2tReUxIa2R3NlpjRjZ5LWFKSWVoSjUwS0I1MExrYlpQWnFRYVVWZkxObE9SbG9vdGRtWUljQlYwWEdUdnUtRW5iUmtZcEpsaGNJQTJWcFUyM3BFdUxCSDFHeEZYMmdTQkNB?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "0ee6b5517c0624826d",
-      "title": "한국수자원공사, AI 활용해 공공 갈등 예방·조정한다 - 연합뉴스",
-      "date": "2026-12-03",
-      "source": "연합뉴스",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Sb1RxSUVKMDBrbGU4YURrVWR1czYyVE5yWVVUT3dZUmFyWU01d0lGOTVmcXlxTDVDSDZrSVN5eGt0VW5neE9GV0tKY0t0dElkNFhGUG9yVEx1Q0XSAWBBVV95cUxOOTE4V1J3YWFvZzlPWnNhT1BWZE5vQ1pOcWVzVlphNnFRTUVMeVNBVnY4Y0JhVThRb3BtZzA2SmtaekRqTTNfaHFrMDZZTXg0R0hHWnZORFRHcU41TEFyb0I?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동"
-      ],
-      "folder": "project-p5"
-    },
-    {
-      "id": "7c16c8373e7752321e",
-      "title": "K-water, AI 갈등관리 시스템 시범운영 - 금강일보",
-      "date": "2026-12-03",
-      "source": "금강일보",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tVjV2UHA1b1V3ZlZuMjJ4cEhYTFNZekdPTUxIU1Rja3RJSmVTN1lYRlFoOFlJZ1V6azRWT1llNFNSaXg1Sk1KWW10REU4Y2pHRXlTa0V1UlZfcTc3SHAzX1dJanRsT1MxbXc?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동",
-        "사업관리"
-      ],
-      "folder": "project-p5"
-    },
-    {
-      "id": "55ff28880670a13799",
-      "title": "K-water용담지사, 함께 하는 아름다운 동행 지원 - 전북도민일보",
-      "date": "2026-12-03",
-      "source": "전북도민일보",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDRhZ2YwdFVoNnNqd3dqbHdfU19ORW51a2szeUQ0T3NpZG9aVnNyeVdHamdiUVlXTUZWaHhQZ2FVODd6dVF2WXh1dU4yTnlOVDNtWjNCSTFIeFVTN3FZbXEzVnJJdXQxV2xHcmdPZXpURHg1UzR0SWRLb1VQbThZMV9WOVl4amM?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "e62e12543e027b9de1",
-      "title": "연천군가족센터·K-water 연천포천권지사, 군남댐 주변 어르신 화합 행사 진행 - 미디어투데이",
-      "date": "2026-12-03",
-      "source": "미디어투데이",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVluNm9NUEdUcE5nbFEtS1U2SndCUmNOOGhHdjRzR1VpSDduandTaGEwaFNTQW9wUF8wdDVYcGprME9EVDhGV3FTc2I0QVZiUURQUWVGTUlBOFRHeDRKXzNyQ0ZaZHV1VElLX3V2bmN5VGZYcE9PMnBVLW55MktCZkF2QmpBOVhLd05rSkxmVXljeWpXbmVRLQ?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "e43b30a479b03be99f",
-      "title": "K-water, 급변하는 물관리 환경에 대응… ‘2026 열린 통합포럼’ 개최 - 디지털비즈온",
-      "date": "2026-12-02",
-      "source": "디지털비즈온",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjU18weXNSR00tYjItaGpnZnZMWE9XOXZ6VWhaVC1UcG5iRzhXRDdZc0hVcTNXblppOTVuVktPRXRYcG9HaVVPcnZ1dXlTNUVCbDctYWJUeDJzTW9mMTgwdHlYYklaTlV6NEFiWG9BX0XSAXRBVV95cUxOcmlBd2JWVTJ5a3pEOWtDRWZvSWp2RHEzUnZNQjN3N1hSMFFsdmNBdHkzeGVFYktJcGVJTXpFMHN1V0JqV0dIOXZCQmpjUndsUjVfMUQ2QkNJVGJhWm1SdmNpN05nT3pybnlYUXBUMzVPMHdzWQ?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동"
-      ],
-      "folder": "project-p5"
-    },
-    {
-      "id": "e4bbfcf786155868fb",
-      "title": "[한국수자원공사] 지역 상생·나눔 실천으로 정부·민간 포상 동시 수상 - 워터저널",
-      "date": "2026-12-02",
-      "source": "워터저널",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZmdieVdyblM0LXJMSzJEQTFTSWIwaDFickNwQXQzYU1uQ0dmaGhWZDVZN01YTzkyZkg4cmRSNjFxUTJDeFRTdFNtUF9oU2FRQW9xTGVUV0RNbnhqY2tZYmlCMXlNM09zNGw2djBkYW1LUdIBdkFVX3lxTE1JTFRFRnlwWEY1Q3dtYmJpS1hJRzVsdTl3VkVCSTFYSS1sRGt5TkxxVXMtblpYWWhfVm4wUmtRR0tOMW5hSmVyNDQ5VzBLUkdzNTkxQlowOFNzMVVHUEtOZlV5TmtyVENDZDBMR0gyWF94U1Bjd2c?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
