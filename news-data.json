@@ -1,18 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T04:28+09:00",
+  "generated_at": "2026-12-23T15:18+09:00",
   "source": "Google News RSS · 검색 결과 (자동 사실 검증 아님)",
   "source_url": "https://news.google.com/rss/search?q=%28%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%22%20OR%20%22K-water%22%20OR%20%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%20%EC%A3%BC%EC%95%94%EB%8C%90%22%29%20when%3A30d&hl=ko&gl=KR&ceid=KR:ko",
   "items": [
     {
-      "id": "9d0e144cbe5525d5d1",
-      "title": "한국수자원공사 감사실, 한부모가정 생활·양육 지원 - 에너지데일리",
-      "date": "2026-12-22",
-      "source": "에너지데일리",
+      "id": "8e3e8f1dbef3b9d5f0",
+      "title": "한국수자원공사 전남북부권지사, 함평군 취약계층 수도요금 지원금 595만 원 기탁 > 뉴스 - 더코리아",
+      "date": "2026-12-23",
+      "source": "더코리아",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01Z09LMFRucG5DbzFXZU1FZzdId0lHVlVlZ0ROSnZoQUY2bmlCTksyYWVZVXJnVE9mY205elRQZTBQVExTbmZKbW9HRlA4RElIMzhZNGdKbmVlOXVVanBmYVFNM3k2UTlhbUUydXluZk9UUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83MUtkM0dKZlNqanZaZFlrN2NPYVFPN0FFLU94c1Y3X1ZCVFV3eUNCcEYtN29HOHZoY1NwVEdJREstZUxyMXZqM0I4NA?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "12f5279445ba7d018c",
+      "title": "한국수자원공사·부동산원, 감사역량 강화 맞손 - 뉴스핌",
+      "date": "2026-12-23",
+      "source": "뉴스핌",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JRXlfWXlIZHdYY2hFREl1SDhnWjQ4aWdPMGVkV2tFOGtmaUNwbVFNX1R5dDA4QWprdnJaZHFMQndRdVZTMFNJSy0yQktvWWpFdllnUUZLRHg0NGpS?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "56ef0b279c56e943e4",
+      "title": "한국수자원공사, 대전 13개 대학 학생 60명에 물관리 현장 개방 - 뉴스티앤티",
+      "date": "2026-12-23",
+      "source": "뉴스티앤티",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JblNiTTF6RGhPblhiSWpZYzFibkxRejRib3ZDRWxQSGNTUWtoUkhPdGdrS3Y4ZzliaGtod2g2VzlkZzBZVTlNalpxNk55WE9ERzF6WUZDWXg1Mi1ZenRvejE3Q3A3dEdSSGc?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "a8ee53a46087c2d40f",
+      "title": "K-water, 한국부동산원과 감사업무 협약 체결 - 한국건설신문",
+      "date": "2026-12-23",
+      "source": "한국건설신문",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kSVJpY3hCdTc0eHFKTmNob29tZ2p6Mnk3M1A1OHVHZXRXcXY1WFlTVGEydVVIdlNOcVRZMmNFWC1KUTZmYkVTV295WkZYMl9jYThWR0dLS20wYm5ocndyZWhONmFMOUJ6Ty1j?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "계약",
+        "사업관리"
+      ],
       "folder": "company-overview"
     },
     {
@@ -27,12 +63,34 @@
       "folder": "company-overview"
     },
     {
+      "id": "9d0e144cbe5525d5d1",
+      "title": "한국수자원공사 감사실, 한부모가정 생활·양육 지원 - 에너지데일리",
+      "date": "2026-12-22",
+      "source": "에너지데일리",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01Z09LMFRucG5DbzFXZU1FZzdId0lHVlVlZ0ROSnZoQUY2bmlCTksyYWVZVXJnVE9mY205elRQZTBQVExTbmZKbW9HRlA4RElIMzhZNGdKbmVlOXVVanBmYVFNM3k2UTlhbUUydXluZk9UUQ?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
       "id": "1e7fb6efbfeb6b0ae7",
       "title": "K-water 감사실, 대전자모원 한부모가정 지원금 300만원 전달 - 파이낸셜뉴스",
       "date": "2026-12-22",
       "source": "파이낸셜뉴스",
       "sourceType": "external",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10NHRyMGVYZmNmY0FtVlRVQ3gtcG5TWTk3a1BBa21YemlrZWZoTkNXdFZiVTIxR2hOSDN6b19Uc0pqWGpIYjdBSV9IX2dZcFU1dFhyUWFqQV9OZw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "417f29e581e3ae93bc",
+      "title": "[공기업 마당] 국가철도공단·인천공항공사·한국수자원공사 - 매일일보",
+      "date": "2026-12-22",
+      "source": "매일일보",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42enExTEJaR1pEZTktenN6V213d0YwTjVsTXZjVE8xaE9iZzBoMHJhLS1JYWZFSFRzVnhJV01pQ3RLUWFtMXkzOXRnY3ZFTVFyaWdGTFZMU1U2NHNteUItZkVhTkw?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
@@ -66,6 +124,17 @@
       "source": "로컬투데이",
       "sourceType": "external",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LS2c3NUw1NzZYVTM5QmJ3Q1Jpa2M1bV9WS0h4bDZVMUg5VURGQWFROHhxX0N6WHU4NURxMHRtYnY4Wi0xWjRXMWRncktsUGpCWlF3dG1sdldqc053V2kybXpnbm0zclZXc0J3LVVhU1Y?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "178a98e7b19da1c5bd",
+      "title": "한국수자원공사 감사실, 대전 자모원에 성금 300만 원 전달…모성보호 물품 지원 - 국제뉴스",
+      "date": "2026-12-22",
+      "source": "국제뉴스",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92SzN3aHQzR2FPUl9Db0ZiV3IxR3pkUDRmVlRwNUpLYWpma0R4MnI4Q0gtcTZMOUZwWUVYSmFZUm5PRUZBdDc4OXRLNDNEOFVnUW5BWC1malphUnVqVlF6NkN6WnN0ZkREZXJDd2FR?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
@@ -180,20 +249,6 @@
       "folder": "project-p4"
     },
     {
-      "id": "ab3a0999d12b05f16a",
-      "title": "[공기업 Pick] 한전KDN·한국전력·한국수자원공사, ‘소비자 권익증진상·고영향AI 인증·겨울철 안전 점검’ - 라이센스뉴스",
-      "date": "2026-12-20",
-      "source": "라이센스뉴스",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2Ylg2aFFFLVlIeHQ0aVBKS3A3MEhUZm5IV3dudjZsSXV6eUg4RnJRbDJyMEttOWd4MmtISEtncnVZLVVDTW84T2xFdFgzVGxIRFRyemg5eVRPTUpCcTVKM2kzZnE1U1dJWVA0?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "안전",
-        "역동"
-      ],
-      "folder": "project-p5"
-    },
-    {
       "id": "ac7f4d83f7d8281050",
       "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황 - 데일리시큐",
       "date": "2026-12-19",
@@ -216,17 +271,6 @@
       "folder": "company-overview"
     },
     {
-      "id": "1f173416808c95a486",
-      "title": "한국수자원공사, 관리 전산시스템 3곳 정보 유출로 1만6,602명 노출 - 글로벌E",
-      "date": "2026-12-19",
-      "source": "글로벌E",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tM3VfTlg4V2djN3J4cXJpMlBHd0xSNUhCb1ZsNkFTblNreFFoTFZhWUhyREMzZFp5XzVXaTF0bS1VajU2RUhzRG8zWS1aM0pBTmxud01yOFg3M2V1SHVIa3VpTGdNSjZXVlFj0gFvQVVfeXFMT0xHYXIwTko2WXlnVi1Ca2Z2NVhVYUtzbnRKZU5rOTQtX3NITWVZc0NOZFE0bjIzenVQaDJ5eEVCandVeFpobzM1Y21mVU5tWXdWWFplTW05UnBydkMwcjVXdmRUZnQ4eE5oUnZXMjMw?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
       "id": "42b91080a0e5e7e764",
       "title": "[단독] 한국수자원공사 정보유출 발표 하루 뒤…다크웹에 해커 “조달·설계 파일 20만여 개 보유” 주장 - 데일리시큐",
       "date": "2026-12-19",
@@ -237,6 +281,17 @@
       "tags": [
         "계약"
       ],
+      "folder": "company-overview"
+    },
+    {
+      "id": "1f173416808c95a486",
+      "title": "한국수자원공사, 관리 전산시스템 3곳 정보 유출로 1만6,602명 노출 - 글로벌E",
+      "date": "2026-12-19",
+      "source": "글로벌E",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tM3VfTlg4V2djN3J4cXJpMlBHd0xSNUhCb1ZsNkFTblNreFFoTFZhWUhyREMzZFp5XzVXaTF0bS1VajU2RUhzRG8zWS1aM0pBTmxud01yOFg3M2V1SHVIa3VpTGdNSjZXVlFj0gFvQVVfeXFMT0xHYXIwTko2WXlnVi1Ca2Z2NVhVYUtzbnRKZU5rOTQtX3NITWVZc0NOZFE0bjIzenVQaDJ5eEVCandVeFpobzM1Y21mVU5tWXdWWFplTW05UnBydkMwcjVXdmRUZnQ4eE5oUnZXMjMw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
       "folder": "company-overview"
     },
     {
@@ -328,18 +383,15 @@
       "folder": "company-overview"
     },
     {
-      "id": "9d6516f2204b06f694",
-      "title": "한국수자원공사, 신임 부서장과 김장 나눔…지역사회 상생경영 실천 - 에너지데일리",
+      "id": "899b436be8836c567b",
+      "title": "한국수자원공사 K-water연구원, 연말 맞아 나눔 실천 - 뉴스1",
       "date": "2026-12-17",
-      "source": "에너지데일리",
+      "source": "뉴스1",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XNUxxaVJfLTE5cURub0FQU1FnaG1TU0xlaWRIa2xISW5hbWpjSTFGeW5pblp6UV9yczVmY3p6anNGRUV0eFJ3YjlvcWdsUXlaTUp4anBac2JOcURwVmpQSGVoRnJ2YlhuSTBrZVc0X0tyQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wX0V4VXBUbi1iTE5kcmU5eVRPTU9yWm9RQ213OURERTNOM0ljZi1JMTRyY2MycnVGaG54bVV2WmFNLXZNanZUSUZoRWs2cWpKalRJdkU0Vl95cTdGOEw2SQ?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "공정",
-        "사업관리"
-      ],
-      "folder": "project-p7"
+      "tags": [],
+      "folder": "company-overview"
     },
     {
       "id": "d090e83c50e491f72d",
@@ -375,17 +427,6 @@
       "folder": "company-overview"
     },
     {
-      "id": "899b436be8836c567b",
-      "title": "한국수자원공사 K-water연구원, 연말 맞아 나눔 실천 - 뉴스1",
-      "date": "2026-12-17",
-      "source": "뉴스1",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wX0V4VXBUbi1iTE5kcmU5eVRPTU9yWm9RQ213OURERTNOM0ljZi1JMTRyY2MycnVGaG54bVV2WmFNLXZNanZUSUZoRWs2cWpKalRJdkU0Vl95cTdGOEw2SQ?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
       "id": "3c96fbdb9be111792b",
       "title": "수자원공사, '제6회 K-water 학술상' 시상식 개최 - 일간투데이",
       "date": "2026-12-17",
@@ -397,12 +438,12 @@
       "folder": "company-overview"
     },
     {
-      "id": "f82f246163faff2aae",
-      "title": "승진 교육이라더니 고무장갑부터 … K-water 새 부서장들의 '매운 신고식' - 뉴데일리 경제",
+      "id": "12b797b5c6da940be3",
+      "title": "수자원공사 K-water 학술상 시상…물문제 해결 기여 연구자 6명 선정 - 뉴스1",
       "date": "2026-12-17",
-      "source": "뉴데일리 경제",
+      "source": "뉴스1",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZV2xIQ3JmVE1sekZYXzdpWHZEVXNfMGhZVnRBeWpiTUU2OV9nVUtHdjRoY3VGeVNXXzJuUlduRkJRQVpSYXNkRzh1dXBpS0I5Rmp4aGhOOXlycHhCZmp2TE1RRjRHdzg4b2FZano2RHVhb2NsRHZUTS1YUdIBgAFBVV95cUxQb053cDJNemNDbmU4RXFOU1doYkJHblMzcTIya1RGa3FndkNTVVJfcHdTZUc2RTYwNTloOEVDc0JYd3N6VnY0dS0yY3k4MVRya0k1Y3ZBV1I0Uzc1WVNMRE0tLTMwU2oyT21SYUd0X1JYVHpGLTFVRk14QlJ0V3BhUw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IRjlhd0ltS3FkRFpWZHpCejYyNlQydm9GdUVIdDJYaEhPbXVOUG4tdmNBRE95SjBGa1NBT20yeFAxSjVQbjludzY4ZC1qdm1YVFI5Sm5vU0ZwUWl4V1BXSA?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
@@ -430,54 +471,6 @@
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
-    },
-    {
-      "id": "c911a946253ff5c3a2",
-      "title": "한국수자원공사, ‘제6회 K-water 학술상’ 시상…물 분야 연구자 6명 선정 - 핸드메이커",
-      "date": "2026-12-17",
-      "source": "핸드메이커",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sb0k0bm5MQm00bFQ2cUNCMmVTdjJEaU9uQURJbTdpZG5QakhiaDVSZ2ttM3J5bEFwVWcwaFVXblhqcFdqUzBCUElHZ0dCeXB1NmtLZ2FZQ1RKc3QzVGtacUg2UUNSYXPSAWtBVV95cUxOdXZnRUR2MXY5dkVrTlVEUnVQSW9YdlMyWWJ3dmhmVFJJQ0dORDdqVXJKSDc4LWF1bDVodTJnYXhoWVVDdG9hTEpjbVdOZDhVY3M5X1BITUpSWVh4X25mUEtxQm9HUERQQ3U0VQ?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "66626f2bd8783f1c7c",
-      "title": "한국수자원공사, 대전 취약계층 800여 가구에 김장김치 2톤 전달 - 뉴스티앤티",
-      "date": "2026-12-17",
-      "source": "뉴스티앤티",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94M1BjQ2doNmIxZWtEbWVROUtxYzNRdFM4R3lkMGhYXzdCLXpFWno0TkF2S1dxZGJCdVRuWE5YeGRfNDR3U0w5Z2pOQmt4al9MUmtncHFUU1VvaHZtN3FwWG10dXdOaXJVU1E?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "d1ce31044f7546c3ac",
-      "title": "한국수자원공사, 신임 부서장들과 김장 나눔 구슬땀… ‘따뜻한 상생’ - 디지털비즈온",
-      "date": "2026-12-17",
-      "source": "디지털비즈온",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GQ1ZhX1NNZU1OZDJ4S0lsbGF1VEtqU3p2aXBvVjM5TzhXbGx3bzZGbDVVRS1rd21GMDBmNXViRzZtcXA1TDVHckJfbXA0bm1NN3BydVBRZkJuZXRJTjNZdHY3ZG55aXdENGpsLXFqNDBrZ9IBdEFVX3lxTE9hV3Q1WjFlRHB3TFltOXJTeGtFRXVVQmRwUWMzemYxdFAza0dPa1l2c3pIaWU0T1YwMjdFSkhOQVZYZ1NOT0FlRDNmQXlLLWRtSUxsWmd3cVJOTmhjLThoZ1haRnEwLUhrS3pkN1p5THc1Y25l?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동"
-      ],
-      "folder": "project-p5"
-    },
-    {
-      "id": "979e19712948fdf917",
-      "title": "“신입사원 온정, 신임 간부가 잇는다”…한국수자원공사, 2000㎏ 김장 나눔으로 ‘현장 상생’ - 스마트경제",
-      "date": "2026-12-17",
-      "source": "스마트경제",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sZlBsajlUdHFvU2xwN054cmlJS05KX0Y0OEw0VFd0Sm9EeURGb3A5NjR4M1lHTml2RTY0VVF2U0s1bEhVYVJUWldxOHRndGs2ZDd2Q2VqVlJwNjZYSlNUb0o5Zkp1Qzk4Y2c1blhGTVE?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동"
-      ],
-      "folder": "project-p5"
     }
   ]
 }
