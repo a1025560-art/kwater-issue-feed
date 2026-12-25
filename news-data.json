@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:33+09:00",
+  "generated_at": "2026-12-26T03:52+09:00",
   "source": "Google News RSS · 검색 결과 (자동 사실 검증 아님)",
   "source_url": "https://news.google.com/rss/search?q=%28%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%22%20OR%20%22K-water%22%20OR%20%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%20%EC%A3%BC%EC%95%94%EB%8C%90%22%29%20when%3A30d&hl=ko&gl=KR&ceid=KR:ko",
   "items": [
@@ -47,17 +47,6 @@
       "folder": "project-p5"
     },
     {
-      "id": "027add0067c71def3c",
-      "title": "한국수자원공사, 한국부동산원과 '감사역량 제고·교류 확대' 맞손 - 컨슈머타임스",
-      "date": "2026-12-24",
-      "source": "컨슈머타임스",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OVFpBaUV0cU5LaVlxazdobzg2ek56NTQ5MDdvRjNYbWllNkN4WUd2cnRrd090TXlIaXhPajN5RjZhTmlBbWFSNGdDMGJkdFhNMGlyRzA1cExkcUpDMFFNaXU4Y3ByVThNMmc?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
       "id": "722a293ab0ffdba546",
       "title": "하노이 송둥 정수장, K-water와 AI 약품 공정 도입으로 운영비 절감 - 스페셜타임스",
       "date": "2026-12-24",
@@ -69,19 +58,6 @@
         "역동",
         "공정",
         "사업관리"
-      ],
-      "folder": "project-p5"
-    },
-    {
-      "id": "47d1adbf2c7a1ae24b",
-      "title": "K-water·부동산원, 감사역량 강화 맞손…AI 감사기법 공유 - 파이낸셜뉴스",
-      "date": "2026-12-23",
-      "source": "파이낸셜뉴스",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYRENtTkU0VHBkTDhGUHdOZWFmLURKLUZCZE03cXhSQnZBbHRweHVzdHhRbnlCbmJRV0dSYWRSek9kV0E2eUd6d242X3o3TVJUZUhBVjVJN3F5Zw?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동"
       ],
       "folder": "project-p5"
     },
@@ -108,20 +84,6 @@
       "folder": "company-overview"
     },
     {
-      "id": "6ff2018fb770b54d27",
-      "title": "“사후 적발 넘어 사전 예방 감사로”…한국수자원공사·한국부동산원, 청렴 동맹 맞손 - 스마트경제",
-      "date": "2026-12-23",
-      "source": "스마트경제",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56M3VlQ2pnOUI1bjkzQUwydElWV1dxdUtyVUowOWhSSWdaS2steVdxcjVRdDlYWWw2eFlwdDNhOGQ5T2c0T1M5eHNibDZwc1BuOWxEb1h0X0RlMEtaZF90eUttTnRZMjdnUE5Lc3FqSmw?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동",
-        "공정"
-      ],
-      "folder": "project-p5"
-    },
-    {
       "id": "2135b45dc6d8556bbc",
       "title": "[포토뉴스]한국수자원공사 소양강댐 지사 연말 봉사활동 - 강원일보",
       "date": "2026-12-23",
@@ -142,6 +104,20 @@
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
+    },
+    {
+      "id": "6ff2018fb770b54d27",
+      "title": "“사후 적발 넘어 사전 예방 감사로”…한국수자원공사·한국부동산원, 청렴 동맹 맞손 - 스마트경제",
+      "date": "2026-12-23",
+      "source": "스마트경제",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56M3VlQ2pnOUI1bjkzQUwydElWV1dxdUtyVUowOWhSSWdaS2steVdxcjVRdDlYWWw2eFlwdDNhOGQ5T2c0T1M5eHNibDZwc1BuOWxEb1h0X0RlMEtaZF90eUttTnRZMjdnUE5Lc3FqSmw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "역동",
+        "공정"
+      ],
+      "folder": "project-p5"
     },
     {
       "id": "56ef0b279c56e943e4",
@@ -177,19 +153,6 @@
         "사업관리"
       ],
       "folder": "company-overview"
-    },
-    {
-      "id": "5fe115ba7ea42e6dd5",
-      "title": "한국수자원공사·한국부동산원, 감사역량 강화 및 전문인력 교류 협력 - 로이슈",
-      "date": "2026-12-23",
-      "source": "로이슈",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HZ1JQeWRWMVpDVkdEbVRvME1MTVYyWEYzUEF0alRrclNJTWY3WUktMDhaNUNRVHpvcEd6Z0M0WTVBbTRFcFIzd1hSeGFEMHphcEJ2VmUtRkRXd2JhWjB6NTJGQ2drckdqRkgzbW1FcktHemhwVkZWS1NR?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "공정"
-      ],
-      "folder": "project-p7"
     },
     {
       "id": "2de7b40de51c058785",
@@ -323,12 +286,12 @@
       "folder": "company-overview"
     },
     {
-      "id": "da173de6a14d5f4b1b",
-      "title": "“댐 주변 농가와의 상생”…한국수자원공사 농특산물 장터 - 인천일보",
-      "date": "2026-12-21",
-      "source": "인천일보",
+      "id": "c8f952fe227aa3ffb7",
+      "title": "한국수자원공사 감사실, 한부모가정에 성금 300만원 전달 - 충청매일",
+      "date": "2026-12-22",
+      "source": "충청매일",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Rjh2c1dtcVE2M0ZBODNSOUZUOU0zVmJNeldEaDNKemZzekE3bVlJUW0tV1kxZnBrVnVROENDaml2YWo0a0M2SHFjZkU2QkhnQ1dxR1RORFVVLU9EOWhtakpDQjIyMmtGR09BQlhJYUc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aczBaU3ZRZ3FZVDFKck5RZGpFR3RNX2huMDdHcWZRa1JpOFprVUp4RTJXNlZjQm85TVBadHYyZWM5Y3RDS2tSUHJYOGFidVZIRmpPUlZxYlRGNUs2VWFGREVBNEtWRWpHYlE?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
@@ -380,6 +343,20 @@
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
+    },
+    {
+      "id": "ab3a0999d12b05f16a",
+      "title": "[공기업 Pick] 한전KDN·한국전력·한국수자원공사, ‘소비자 권익증진상·고영향AI 인증·겨울철 안전 점검’ - 라이센스뉴스",
+      "date": "2026-12-20",
+      "source": "라이센스뉴스",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2Ylg2aFFFLVlIeHQ0aVBKS3A3MEhUZm5IV3dudjZsSXV6eUg4RnJRbDJyMEttOWd4MmtISEtncnVZLVVDTW84T2xFdFgzVGxIRFRyemg5eVRPTUpCcTVKM2kzZnE1U1dJWVA0?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "안전",
+        "역동"
+      ],
+      "folder": "project-p5"
     },
     {
       "id": "06aaa77b95a85f240b",
@@ -481,6 +458,28 @@
       "source": "뉴스1",
       "sourceType": "external",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IRjlhd0ltS3FkRFpWZHpCejYyNlQydm9GdUVIdDJYaEhPbXVOUG4tdmNBRE95SjBGa1NBT20yeFAxSjVQbjludzY4ZC1qdm1YVFI5Sm5vU0ZwUWl4V1BXSA?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "c9facf00ee8a5b311e",
+      "title": "한국수자원공사, 물산업 발전 기여 연구자 6명 시상...대상 이승오 교수 - 위키트리",
+      "date": "2026-12-17",
+      "source": "위키트리",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RYXlBRGZTTmFTMW14elh2STNWVERZWU9Ha0FfQ2JfeUppMEdvcW9HbVEwM0lSNTFWbWpJYU85d1JVdXp0UEF1a2Z0dGFzVE1sUFlJYjF3?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "e50dfd0252e0272ab3",
+      "title": "한국수자원공사 영주댐지사, 이불 1천190채 빨아주고 겨울 이불 70채 나눠 - 매일신문",
+      "date": "2026-12-16",
+      "source": "매일신문",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ERDNqVlhxbWc3RGhtaEs0c0d1WHp5cWlWalBnRHNXejRWWkxENEtrSnp4WWFnTl92Z183NUk5dW0tWmJORnFzdjBEOXByUGtFT3plTDVDb2ZhSHRnWWZvdFZ3?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
