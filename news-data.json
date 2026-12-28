@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:02+09:00",
+  "generated_at": "2026-12-29T07:46+09:00",
   "source": "Google News RSS · 검색 결과 (자동 사실 검증 아님)",
   "source_url": "https://news.google.com/rss/search?q=%28%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%22%20OR%20%22K-water%22%20OR%20%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%20%EC%A3%BC%EC%95%94%EB%8C%90%22%29%20when%3A30d&hl=ko&gl=KR&ceid=KR:ko",
   "items": [
+    {
+      "id": "a6c16c614897c39cb5",
+      "title": "한국부동산원·한국수자원공사, 내부통제 강화 위한 감사 업무협약 체결 - 매일일보",
+      "date": "2026-12-28",
+      "source": "매일일보",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kcHpHb0t4cEhZc0xzY1JOVGllTUxTWGJXeUdFSmMydEVzQnJNeUNKQzk5N1hlSEw0alZqcV9JRFRnYWlBU0p6RGxzQVRIT00wV0hKQUpnWllwYTlLY21SdkQxZVQ?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "계약"
+      ],
+      "folder": "company-overview"
+    },
     {
       "id": "430dbafa6095197881",
       "title": "[비즈데이터] K-water 베트남 하노이 송둥 정수장 AI 정수장 구축 참여 - 워터저널",
@@ -32,12 +45,52 @@
       "folder": "project-p7"
     },
     {
+      "id": "59cc7cec427c754c2b",
+      "title": "한국부동산원·한국수자원공사, 감사 업무협약 체결 - 전문건설신문",
+      "date": "2026-12-28",
+      "source": "전문건설신문",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqNnowdjgzWUk1NlkzQndSQmJvV1pvS3FlZndsRFBkajhRWmdJTmM2b2t5WXp0MkViVTZ1TGJDUXVWd2FpME9BcXBBR2V2MWJSUXJmOElOZVBUTjlsQ3hfTFBkalRwUW5PUXJV?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "계약"
+      ],
+      "folder": "company-overview"
+    },
+    {
+      "id": "a83f4a1533cca20487",
+      "title": "한국부동산원-한국수자원공사, 감사 업무협약 체결...내부통제 역량 강화 및 청렴문화 확산 - www.hidomin.com",
+      "date": "2026-12-28",
+      "source": "www.hidomin.com",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5bkktaWpaTWlqOXIyT0g0TlVJTWhVQzJRZUlSeUlnQTJpQmNjLVhDVjV5emx0VnNXRExZSXotdHRVbmIzMklmNm8taTFXM0g2b0JscVk1dFo5LTN5TTlLaUxIYlZqTXlpd1E?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "공정",
+        "계약"
+      ],
+      "folder": "project-p7"
+    },
+    {
       "id": "c4e52497ee6d6b4dab",
       "title": "디지털프레소, 한국수자원공사 ‘국가 K-테스트베드’ 실증기업 선정 - 에이빙",
       "date": "2026-12-28",
       "source": "에이빙",
       "sourceType": "external",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RZjVmNE9VX1BPUmNxY1VHZ094Ul83RTc0RXZtT3drSVZkT01QQXhuRDR5eFhnVjQwT2ZobWlFR3Z2bVVXWlNjWWVCX1pvbHJaNGNyaDQ2YkxUb0FvMG1lalh3MjdQSGfSAWtBVV95cUxNQnNGYk8wV21CZ1FFRF93ajIwWm9MbUJZU3p3NUhFZE5fVkZfVTNPZm1PcC11VmJJc0ozMFBHR05LOG0taTM2YUxMZUcxcVBRdG9lSW15SHQxRW9ESDRtNFFMYmxZNE90MkxyZw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "역동"
+      ],
+      "folder": "project-p5"
+    },
+    {
+      "id": "caaf4b6884784a9171",
+      "title": "한국부동산원·한국수자원공사, 감찰 손잡았다…공공기관 ‘AI 교차감사’ 시동 - 청년투데이",
+      "date": "2026-12-28",
+      "source": "청년투데이",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RR256dzZ1djlIMDRlaFRTZXF4WlF1c0NiTjlFVTdrcTMwdDFoY0xieUdYZGVvMHlpWVRYWS1FWXdiNVc5czRnMkhieG92VWdkVEVHc2JiOW5raFpBeTI1WkQxbW9vaS1BbUE?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [
         "역동"
@@ -82,31 +135,6 @@
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
-    },
-    {
-      "id": "b02919e53b22319b4d",
-      "title": "한국수자원공사·한국부동산원, 감사역량 강화 맞손…국민 신뢰 높인다 - 충청매일",
-      "date": "2026-12-23",
-      "source": "충청매일",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OQ0d6SmJMZDNWYmRxd0ZSeWl4c2VZMkh6cFZSUV9pZjIxdy1EN042MWQ4ZW1UVy1SQWRQTFdjSEFQYk1lcGVIbFN5YzRhR3BmLXFWLTlYRFcxZ1VqMXo3Rzg4d2tmbkQ2NHc?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "6ff2018fb770b54d27",
-      "title": "“사후 적발 넘어 사전 예방 감사로”…한국수자원공사·한국부동산원, 청렴 동맹 맞손 - 스마트경제",
-      "date": "2026-12-23",
-      "source": "스마트경제",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56M3VlQ2pnOUI1bjkzQUwydElWV1dxdUtyVUowOWhSSWdaS2steVdxcjVRdDlYWWw2eFlwdDNhOGQ5T2c0T1M5eHNibDZwc1BuOWxEb1h0X0RlMEtaZF90eUttTnRZMjdnUE5Lc3FqSmw?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "역동",
-        "공정"
-      ],
-      "folder": "project-p5"
     },
     {
       "id": "56ef0b279c56e943e4",
@@ -256,17 +284,6 @@
       "folder": "company-overview"
     },
     {
-      "id": "da173de6a14d5f4b1b",
-      "title": "“댐 주변 농가와의 상생”…한국수자원공사 농특산물 장터 - 인천일보",
-      "date": "2026-12-21",
-      "source": "인천일보",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Rjh2c1dtcVE2M0ZBODNSOUZUOU0zVmJNeldEaDNKemZzekE3bVlJUW0tV1kxZnBrVnVROENDaml2YWo0a0M2SHFjZkU2QkhnQ1dxR1RORFVVLU9EOWhtakpDQjIyMmtGR09BQlhJYUc?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
       "id": "c35122b57636ba968f",
       "title": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장 - 보안뉴스",
       "date": "2026-12-21",
@@ -334,19 +351,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcm1JME5kNjdrdGlsMHp6Y0VmZVJGTC1YcjgydUVFaHZ6czlCQTcwcjZfdzIteTZnd05NWGxNTWtjS3pHVHVRRVRYcmtWM2ZLeWZ0M2pMY2xhM29RZU5qa3ZKeFBGc3R1bEJ6RWRiRQ?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "ea6ac9f5d265da412c",
-      "title": "한국수자원공사, 인사 8천·조달 7천여 명 개인정보 유출 - 내외경제TV",
-      "date": "2026-12-19",
-      "source": "내외경제TV",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vM19yeTBrUFJUdXFiVlRlblZDcnhQZ1B4WjVRS29zN0JZeHZFVTczQ2tZdnh2TGo1LVNqZnRVTXZkZUVZY1NoZHJNbmxJNHg5MzlHdVVRWkZlMHZFMHZtR3BzTFZlZ205X0pj?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "계약"
-      ],
       "folder": "company-overview"
     },
     {
