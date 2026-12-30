@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T05:12+09:00",
+  "generated_at": "2026-12-30T15:54+09:00",
   "source": "Google News RSS · 검색 결과 (자동 사실 검증 아님)",
   "source_url": "https://news.google.com/rss/search?q=%28%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%22%20OR%20%22K-water%22%20OR%20%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%20%EC%A3%BC%EC%95%94%EB%8C%90%22%29%20when%3A30d&hl=ko&gl=KR&ceid=KR:ko",
   "items": [
+    {
+      "id": "f1da4f656b9d35509a",
+      "title": "합천군, K-water 합천댐지사와 ‘물의 땅, 봉산Island’ 업무협약 체결 - 시사코리아저널",
+      "date": "2026-12-30",
+      "source": "시사코리아저널",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81Y29EZXdSSEVxNTFGRm5OTk0yTTl0T0szWEQ5SC1pcWJOVlF5S1hWd0pzak5RcjN0NHk2SEgwUUp1YW5SUmsxM3Z3cTVwTmVjdTczcUdyaVNJbUVVd2M0RGRIQlpKVEpO?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "계약"
+      ],
+      "folder": "company-overview"
+    },
     {
       "id": "4c7f07261dbbf3e858",
       "title": "“나누면 행복은 두 배”…K-water 양주수도지사, 취약계층 수도요금 지원 나서 - 경기일보",
@@ -13,6 +26,19 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44dE4wUVZNQTZWanMtRXQ4VGYzZFRoa1FmdGhKWHZzZWljSFNTSElscjhNNDZnUG5LSXBGdkFLblAxSXgtZ0ExVUhLMHRfSFMtckN2OUFxcEtCT2s?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "311d0d97e44b1c0833",
+      "title": "합천군-K-water, 합천호 대표관광콘텐츠 조성 협약 - 경남도민일보",
+      "date": "2026-12-29",
+      "source": "경남도민일보",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbXRnZ0xJZW5QNFJnMmlNUEhRU3ByczlfTlVtLVNLWVR5U1M1UjBBdW9ZNFUxQzRmR2lCa3pGblIwbG9BeWd4VXFpdHJLM1BSSTdIWUFIMy1HZWQ4RXVZSGQ3dzBHMkppbWc?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "계약"
+      ],
       "folder": "company-overview"
     },
     {
@@ -51,19 +77,6 @@
       "folder": "project-p4"
     },
     {
-      "id": "311d0d97e44b1c0833",
-      "title": "합천군-K-water, 합천호 대표관광콘텐츠 조성 협약 - 경남도민일보",
-      "date": "2026-12-29",
-      "source": "경남도민일보",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbXRnZ0xJZW5QNFJnMmlNUEhRU3ByczlfTlVtLVNLWVR5U1M1UjBBdW9ZNFUxQzRmR2lCa3pGblIwbG9BeWd4VXFpdHJLM1BSSTdIWUFIMy1HZWQ4RXVZSGQ3dzBHMkppbWc?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "계약"
-      ],
-      "folder": "company-overview"
-    },
-    {
       "id": "2d43f8cd08e5d2cb63",
       "title": "K-water 금강유역협력단, 괴산군 취약계층 욕실환경 개선사업 지원 - 충청타임즈",
       "date": "2026-12-29",
@@ -78,12 +91,12 @@
       "folder": "project-p7"
     },
     {
-      "id": "cd29d55af8d4cee9c6",
-      "title": "한국수자원공사 연천포천권 지사, 2026 댐잇 프로젝트 4기 시상식 개최…성과 공유 - 한국경제",
+      "id": "a801cc667edb5b3576",
+      "title": "한국수자원공사 연천포천권지사, ‘댐잇프로젝트’ 4기 성과 공유 - 스포츠경향",
       "date": "2026-12-29",
-      "source": "한국경제",
+      "source": "스포츠경향",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxcXVPcXVTWUkxUkV1SFVEOS1ZUjlwbnFId2xHcmRBSWNqTkhKNzhXUlV4NUM0LW1oa0o2b3FVaVV1dnRPOVd1OVpUVjlPaWhsV2oyc3FsdjVGQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54T3hzNnVjajJnTHZOWTZQeklXQ3NzcWN4aWs4TUl2enZQRS1DRG9rWm1lbW9fTXZjZ0FDTU5fM2JtVGV1MEt6c3VDZ3NxcWtYRk1JYkFfTTZaRk5kT1HSAWNBVV95cUxObmkxSE1pTllOVzhiREJFdC1sdXZVdHNRcUhWS21vbVZ1bFlLZ0x3RXRma1R1VER2ZlRJNHZoTDZfN2J5MjBKRWJ0WktLWVhILTdJTWRUMG9tZmVOZ19aLUtsdWM?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
@@ -95,6 +108,17 @@
       "source": "한국NGO신문",
       "sourceType": "external",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKbXdNb3J6a19zeDRpNE9BMTRKTkEyZEg5R2RRalBEX2dyak5udkEySmlEQ0x3RDZFWVdZOVZwemlXcFhQcklnZUlKZ3ZDUFVfZHgtOHVQcVlocGYzcWREUzhaS3RUMnBY?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
+    },
+    {
+      "id": "cd29d55af8d4cee9c6",
+      "title": "한국수자원공사 연천포천권 지사, 2026 댐잇 프로젝트 4기 시상식 개최…성과 공유 - 한국경제",
+      "date": "2026-12-29",
+      "source": "한국경제",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxcXVPcXVTWUkxUkV1SFVEOS1ZUjlwbnFId2xHcmRBSWNqTkhKNzhXUlV4NUM0LW1oa0o2b3FVaVV1dnRPOVd1OVpUVjlPaWhsV2oyc3FsdjVGQQ?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
@@ -121,43 +145,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjhCZEsyTjNSYlNYSUoxRlo4VTR0ODh5aEQxN3IzYUZ0RHVqZzVmRnpOdm1YTlR2LVFjYlp6eWVwYUtyOWMteFBfSV9idlhFR2JiZE0yVGZ1alBkTFpSWFdqTUZCd0JPMW5QanpTbTljalhwOHlLaTJSRmttQU0ydjJxLVo1S05mU3VFTg?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "a801cc667edb5b3576",
-      "title": "한국수자원공사 연천포천권지사, ‘댐잇프로젝트’ 4기 성과 공유 - 스포츠경향",
-      "date": "2026-12-29",
-      "source": "스포츠경향",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54T3hzNnVjajJnTHZOWTZQeklXQ3NzcWN4aWs4TUl2enZQRS1DRG9rWm1lbW9fTXZjZ0FDTU5fM2JtVGV1MEt6c3VDZ3NxcWtYRk1JYkFfTTZaRk5kT1HSAWNBVV95cUxObmkxSE1pTllOVzhiREJFdC1sdXZVdHNRcUhWS21vbVZ1bFlLZ0x3RXRma1R1VER2ZlRJNHZoTDZfN2J5MjBKRWJ0WktLWVhILTdJTWRUMG9tZmVOZ19aLUtsdWM?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "0c6c868b1f3a46d9c0",
-      "title": "K-water 금강유역협력단, 괴산군 취약계층 욕실환경 개선으로 생활 속 물 복지 실현 - 미디어대전",
-      "date": "2026-12-29",
-      "source": "미디어대전",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10T2hncnptZ3o2akVvZ1FwZnZIOFVQNGkwdTd6bU52NzJVYmRyZkRsNkFGQ3UyVURxRFFZR3g3U1ZHWFRESXdQSEVuenNzckdsdFVkaEJEblVRUEVDQWRmMTZvT05aUQ?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "공정"
-      ],
-      "folder": "project-p7"
-    },
-    {
-      "id": "4ab36291fc48198533",
-      "title": "합천군, K-water 합천댐지사와‘물의 땅, 봉산Island’ 업무협약 체결 - 영남신문",
-      "date": "2026-12-29",
-      "source": "영남신문",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Kb0tTM01ULXVfQzJiNnlKSHZZb2dCTHJDV19SbmJNU1R2NWlHSTFkZE5JcEtUNGppRm9jQWRpQU9qQUVxSHBmMWFxT0dqOGFhRlBFMVFUaFI3bUZpMVB1UFY3dmJCcXVaelBHSk1R?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "계약"
-      ],
       "folder": "company-overview"
     },
     {
@@ -251,6 +238,21 @@
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [
         "역동",
+        "사업관리"
+      ],
+      "folder": "project-p5"
+    },
+    {
+      "id": "722a293ab0ffdba546",
+      "title": "하노이 송둥 정수장, K-water와 AI 약품 공정 도입으로 운영비 절감 - 스페셜타임스",
+      "date": "2026-12-24",
+      "source": "스페셜타임스",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MLUk4VDhXZlh6RzZJYjRwR083YlIyNFdQZ3hUS3ludTNYTEZhZzI1eUV3Mlo5aURBQkYzdHpWUGV6MVpKNVV2bWU3LVFQN3FQYnk4NVVHR0lHaHZzVEJ1Uk9BUUw0TVVsbU9GTHgtbkltQmM?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "역동",
+        "공정",
         "사업관리"
       ],
       "folder": "project-p5"
@@ -416,19 +418,6 @@
       "folder": "project-p5"
     },
     {
-      "id": "c75af62948ea7c763b",
-      "title": "양승조 K-water 사장, 지천댐 현장 점검…“용수 확보·홍수 예방 중요” - 프레시안",
-      "date": "2026-12-21",
-      "source": "프레시안",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IcDkyRTl5SUFndXdWVVFpRlZfSHhBbHFNTldSdFJEREExWFQ0QnRhOWx0MnZwdDM0R2EwU3pHbi1TcXhMdXQzRXdzeTB2N1FsZkxqZWo3TGZqa2xPaGVvV0dUMkVLLUVtVExN?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "안전"
-      ],
-      "folder": "project-p4"
-    },
-    {
       "id": "6b94bd77881908a0f3",
       "title": "K-water 예천수도지사, 취약계층에 따뜻한 겨울나기 지원 - 매일신문",
       "date": "2026-12-21",
@@ -487,6 +476,17 @@
         "역동"
       ],
       "folder": "project-p5"
+    },
+    {
+      "id": "33404ad67ca69530af",
+      "title": "한국수자원공사, 제6회 K-water 학술상 시상…연구자 6명 선정 - 오늘경제",
+      "date": "2026-12-17",
+      "source": "오늘경제",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KcWNwb1EtMlUtMW1KcXAyU0hfX1ZHbWFmY2ExTGVMTjJNb0tOTFRUdGt6ZkI0MzE5bm92QWp1MEtaUmh4VjQ0UHFWcjR4d000eWwwSzVlX2ROeUZVX0U0dUNPXzZnZkJaUFZqdFZqakdfLTQ?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
+      "folder": "company-overview"
     }
   ]
 }
