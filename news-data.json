@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:56+09:00",
+  "generated_at": "2027-01-01T05:00+09:00",
   "source": "Google News RSS · 검색 결과 (자동 사실 검증 아님)",
   "source_url": "https://news.google.com/rss/search?q=%28%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%22%20OR%20%22K-water%22%20OR%20%22%ED%95%9C%EA%B5%AD%EC%88%98%EC%9E%90%EC%9B%90%EA%B3%B5%EC%82%AC%20%EC%A3%BC%EC%95%94%EB%8C%90%22%29%20when%3A30d&hl=ko&gl=KR&ceid=KR:ko",
   "items": [
@@ -10,7 +10,7 @@
       "date": "2026-12-31",
       "source": "투데이에너지",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11S3JyV3B5aEpYMEhqeXVzUXY0ckpORDFQSEx4RmhpZnV6VWpXeENyOEp3YXQxVzZfNUFvNGhTRUNkcWdSTW9nMG9BTFRmZkw2U19XWFZhWTR4eTZVcmdqaTZpOHYyeUQ2V3pfRg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01a1otSGQ3Z1REVjFSOWVKOER2bWV0NzA5ZGZaZ2liUjJjNnRQaGZaQnFmX0N5RTI1TkY2ekpxOGI5cE93b2ZnMWozNUVfQkRldTJ3bGd0NWxKdkptSjd2dVpabmh6YkV1OW5xTk1B?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
@@ -52,6 +52,17 @@
       "tags": [
         "계약"
       ],
+      "folder": "company-overview"
+    },
+    {
+      "id": "376b0f4c2f76388f95",
+      "title": "한국수자원공사 양주수도지사, 이웃돕기 성금 630만 원 기부 - 미디어투데이",
+      "date": "2026-12-30",
+      "source": "미디어투데이",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZl9pYmFYTWdzcjlrSU1jU09PY05Vd2Zfd0Z1Y05rY0RXUTEwTXpScURwQzNfejBIUWdwVEVackdCTGdHNlNBRGJ2empNaUphNUNjYlR3SjZhcnNFN2ZfV3Z4X08zUzVPYjVrUGJCZDlZd2ZWYS1wZEZkZ1prU2Q2VEQzdklrSHQwT29YSzQ5Vlk4Q1RpQ0RGMw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [],
       "folder": "company-overview"
     },
     {
@@ -334,6 +345,19 @@
       "folder": "company-overview"
     },
     {
+      "id": "62e996db046a70b006",
+      "title": "부산 강서구, 한국수자원공사 찾아 주민 애로 해소·교통인프라 확충 건의 - 부산일보",
+      "date": "2026-12-23",
+      "source": "부산일보",
+      "sourceType": "external",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSEhmLUF2VFpmekhjbFVRMWVqYW1xV2FEdUNHZEdmX0J4UFA0V2RqMXh0RjhPN29NZnQxWkhxQkI4T3BwMVZRRE4tSGRCNlFPdmx2WUVDTGh0V0QzeGZadThCckxDTUZJQkcwYlZwd19rcUhsSV9IUV9YMDJsNmJSWkVjWlBHZw?oc=5",
+      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
+      "tags": [
+        "공정"
+      ],
+      "folder": "project-p7"
+    },
+    {
       "id": "ae4a370d06fdd7a04a",
       "title": "한국수자원공사, 충청권 대학생 60명 대상 오픈캠퍼스 운영 - 쿠키뉴스",
       "date": "2026-12-23",
@@ -347,12 +371,12 @@
       "folder": "company-overview"
     },
     {
-      "id": "62e996db046a70b006",
-      "title": "부산 강서구, 한국수자원공사 찾아 주민 애로 해소·교통인프라 확충 건의 - 부산일보",
+      "id": "5fe115ba7ea42e6dd5",
+      "title": "한국수자원공사·한국부동산원, 감사역량 강화 및 전문인력 교류 협력 - 로이슈",
       "date": "2026-12-23",
-      "source": "부산일보",
+      "source": "로이슈",
       "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TSV9PUzU1VGF4MzhaWDJXazFmcHhndjhRSDJKelhEOUNneDZSamJlRWVwLUhab242aXZ0eUpwVGFXaldkanpodUFvLUZKNDY4dEhON2FCSlNEVWVZbnYwY1l0Z0lUOGwzNzZpX2pHUElXYndY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HZ1JQeWRWMVpDVkdEbVRvME1MTVYyWEYzUEF0alRrclNJTWY3WUktMDhaNUNRVHpvcEd6Z0M0WTVBbTRFcFIzd1hSeGFEMHphcEJ2VmUtRkRXd2JhWjB6NTJGQ2drckdqRkgzbW1FcktHemhwVkZWS1NR?oc=5",
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [
         "공정"
@@ -470,31 +494,6 @@
       "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
       "tags": [],
       "folder": "company-overview"
-    },
-    {
-      "id": "2790a13e86de6c52d1",
-      "title": "한국수자원공사, 완도 결혼이주가정 자격·실습 교육 - 전남일보|진일보",
-      "date": "2026-12-20",
-      "source": "전남일보|진일보",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qcm1JME5kNjdrdGlsMHp6Y0VmZVJGTC1YcjgydUVFaHZ6czlCQTcwcjZfdzIteTZnd05NWGxNTWtjS3pHVHVRRVRYcmtWM2ZLeWZ0M2pMY2xhM29RZU5qa3ZKeFBGc3R1bEJ6RWRiRQ?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [],
-      "folder": "company-overview"
-    },
-    {
-      "id": "06aaa77b95a85f240b",
-      "title": "양승조 한국수자원공사 사장, 협력사까지 아우르는 빈틈없는 겨울철 안전관리 강조 - 세계환경신문",
-      "date": "2026-12-18",
-      "source": "세계환경신문",
-      "sourceType": "external",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zV2xOSk9jbWRDNHN4Z2EwRkRsUGxVOXJsZERBV2Nab21zaWdyUDE5MkVqZ29uYm5xUlFhelNqZnNMSi1xQllzdjZwbkJXMHVvRUUtY3lmbTFyeEpfNUJz?oc=5",
-      "summary": "뉴스 검색 피드에서 제목과 게시일을 수집했어요. 사실관계는 기사 원문과 공식 자료를 대조해 확인해 주세요.",
-      "tags": [
-        "안전",
-        "공정"
-      ],
-      "folder": "project-p4"
     }
   ]
 }
